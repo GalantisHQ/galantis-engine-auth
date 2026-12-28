@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "useUnknownInCatchVariables": true, "allowJs": false, "checkJs": false },
+  "include": ["clerk/app/**/*.ts"]
+}

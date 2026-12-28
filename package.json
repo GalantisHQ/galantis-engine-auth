@@ -1,0 +1,38 @@
+{
+  "name": "auth-galantis-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Send the sign-in emails of Auth0 and Clerk through Galantis Engine",
+  "homepage": "https://www.galantis.com/engine",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GalantisHQ/galantis-engine-auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GalantisHQ/galantis-engine-auth/issues",
+    "email": "support@galantis.com"
+  },
+  "license": "MIT",
+  "author": "Galantis <support@galantis.com> (https://www.galantis.com/engine)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test 'test/*.test.js'",
+    "types": "tsc -p . && tsc -p tsconfig.clerk.json",
+    "live": "node test/live.js",
+    "check": "npm run types && npm test"
+  },
+  "devDependencies": {
+    "@auth0/actions": "0.38.0",
+    "@clerk/nextjs": "7.15.3",
+    "@types/node": "24.0.0",
+    "@types/react": "19.2.0",
+    "ajv": "8.21.0",
+    "next": "16.5.3",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}
