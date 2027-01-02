@@ -15,6 +15,18 @@ The emails with codes, links and new passwords of your sign-in service, sent fro
 
 Both do the same three things. When we are busy or away, the service tries again. A repeat never sends twice. When we refuse an email, the reason stands in your log.
 
+## Test it on your own machine
+
+```bash
+npx mocksend run -- npm run dev
+```
+
+The route for Clerk then hands its emails to [Mocksend by Galantis Engine](https://github.com/GalantisHQ/galantis-engine-mocksend), and nobody gets them. You read each one at http://127.0.0.1:4800, with its code. You need no key of ours. Set `CLERK_WEBHOOK_SIGNING_SECRET` as always. Clerk reaches the route on your machine through a tunnel.
+
+The Action for Auth0 runs at Auth0, not on your machine, so this is not for that one.
+
+An app in a container, or in Bun or Deno, doesn't take part in this. It sends for real until you [set its address](https://github.com/GalantisHQ/galantis-engine-mocksend/blob/main/docs/connect-your-app.md).
+
 ## Work on it
 
 Node 22.18 or higher.
